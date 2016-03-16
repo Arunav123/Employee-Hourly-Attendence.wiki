@@ -12,9 +12,8 @@ SOFTWARE ENGINEERING PHASE- I
 
 CLASS DIAGRAM
 
-https://github.com/Arunav123/Employee-Hourly-Attendence/commit/1476dca55fd5a2f22c5fb564c78ad2c334795b33
+https://github.com/Arunav123/Employee-Hourly-Attendence/blob/master/Class%20Dig.png?raw=true
 
 
 USE-CASE DIAGRAM
 
-![](https://github.com/Arunav123/Employee-Hourly-Attendence/blob/master/Employee%20Attendance%20System%20(%20Use%20Case%20Diagram%20(UML)).zargo)
